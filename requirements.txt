@@ -1,0 +1,4 @@
+openai
+tenacity
+requests
+python-dotenv
