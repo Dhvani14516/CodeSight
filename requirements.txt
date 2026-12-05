@@ -2,3 +2,4 @@ openai
 tenacity
 requests
 python-dotenv
+pydriller
