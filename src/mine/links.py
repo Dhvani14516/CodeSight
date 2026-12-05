@@ -1,8 +1,8 @@
 """Find links to issues, PRs and other commits in commit messages.
 
-Used by link_census.py (Day 2) and later by graph/build.py (Day 4).
+Used by link_census.py and graph/build.py.
 Note: on GitHub, issues and PRs share one number sequence, so "#123" can be
-either. Day 3 (GitHub API) tells you which one it is.
+either. The GitHub API data (issues.py) tells you which one it is.
 """
 import re
 

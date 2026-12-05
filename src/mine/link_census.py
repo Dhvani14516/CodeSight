@@ -1,4 +1,4 @@
-"""Day 2: count the commits and the links between commits, issues and PRs.
+"""Count the commits and the links between commits, issues and PRs.
 
 Usage (from the project folder):
     python -m src.mine.link_census --commits data/flask_commits.jsonl --repo data/repos/flask
