@@ -16,6 +16,7 @@ client = OpenAI(base_url="https://openrouter.ai/api/v1",
                 api_key=os.environ["OPENROUTER_API_KEY"])
 MAIN = os.environ.get("CODESIGHT_MODEL", "")  # pinned ':free' model ID, logged with results
 FALLBACKS = [m for m in os.environ.get("CODESIGHT_FALLBACKS", "").split(",") if m]
+JUDGE = os.environ.get("CODESIGHT_JUDGE_MODEL", "")  # different model family, used only for grading
 CACHE = pathlib.Path("data/llm_cache")
 CACHE.mkdir(parents=True, exist_ok=True)
 _last = 0.0
