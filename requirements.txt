@@ -3,3 +3,4 @@ tenacity
 requests
 python-dotenv
 pydriller
+neo4j
